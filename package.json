@@ -1,0 +1,8 @@
+{
+  "name": "qr-frontend-module",
+  "version": "1.0.0",
+  "description": "Mobile-first Driver Frontend UI for QR-Parking-Tracker",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
